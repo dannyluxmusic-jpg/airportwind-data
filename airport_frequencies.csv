@@ -1,4 +1,4 @@
-# updated 2026-11-01 12:47:23.200951
+# updated 2026-11-29 15:13:16.092977
 icao,type,value
 00OH,ctaf,122.900
 00OI,unicom,123.050
@@ -162,7 +162,9 @@ icao,type,value
 12IL,ctaf,122.900
 12ME,ctaf,122.900
 12NK,unicom,122.800
+12NR,ctaf,122.900
 12OA,ctaf,122.900
+12SC,ctaf,122.900
 13AK,ctaf,122.800
 13GA,unicom,122.800
 13MN,ctaf,122.900
@@ -198,7 +200,9 @@ icao,type,value
 17NK,ctaf,122.900
 17NR,unicom,122.800
 17OH,ctaf,122.900
+17TA,ctaf,122.900
 17TS,unicom,122.800
+17WA,ctaf,122.900
 17WT,ctaf,122.900
 18AR,unicom,122.800
 18AZ,awos_phone,480-488-7882
@@ -217,6 +221,7 @@ icao,type,value
 19NR,ctaf,122.900
 19NY,ctaf,122.900
 19OH,ctaf,122.900
+19TT,ctaf,122.900
 1AA0,ctaf,123.000
 1AA0,unicom,123.000
 1AK4,ctaf,122.500
@@ -267,6 +272,7 @@ icao,type,value
 1TA7,ctaf,122.900
 1TE5,ctaf,122.900
 1VA1,ctaf,122.850
+1WA3,ctaf,122.900
 1WI7,ctaf,122.900
 1XS4,ctaf,122.900
 1XS7,unicom,122.800
@@ -357,6 +363,7 @@ icao,type,value
 29NR,ctaf,122.900
 29NY,ctaf,122.900
 29WI,ctaf,122.900
+29XS,ctaf,122.900
 2AK0,ctaf,122.900
 2AL1,ctaf,122.900
 2AL3,unicom,122.800
@@ -375,7 +382,9 @@ icao,type,value
 2GA4,ctaf,122.900
 2IA4,ctaf,122.900
 2ID9,ctaf,122.900
+2IL4,ctaf,122.875
 2IL8,ctaf,122.900
+2IS1,ctaf,122.900
 2KS3,ctaf,122.900
 2LA4,ctaf,122.900
 2LS0,unicom,123.000
@@ -535,6 +544,8 @@ icao,type,value
 3GA8,unicom,122.800
 3GE9,ctaf,122.900
 3IA3,ctaf,122.900
+3IA4,ctaf,122.900
+3IA9,ctaf,122.900
 3II7,unicom,122.800
 3IL0,ctaf,122.900
 3IL1,ctaf,122.900
@@ -696,10 +707,12 @@ icao,type,value
 4CA5,unicom,123.075
 4CL5,unicom,123.050
 4CL7,unicom,123.000
+4CO9,ctaf,122.900
 4FA1,ctaf,122.900
 4FA2,ctaf,122.900
 4FA4,ctaf,122.900
 4GA0,unicom,122.800
+4IA6,ctaf,122.900
 4LA4,unicom,123.075
 4MD5,ctaf,122.900
 4MD8,ctaf,122.900
@@ -787,6 +800,7 @@ icao,type,value
 53NR,ctaf,122.900
 53OH,ctaf,122.900
 54AK,ctaf,122.800
+54AL,ctaf,122.900
 54AZ,ctaf,123.000
 54AZ,unicom,123.000
 54FA,ctaf,122.900
@@ -819,6 +833,7 @@ icao,type,value
 57MD,ctaf,122.900
 57MI,ctaf,122.900
 57NJ,ctaf,122.900
+57OH,ctaf,122.900
 57PN,ctaf,122.900
 57SC,ctaf,122.900
 57VG,ctaf,122.900
@@ -850,6 +865,7 @@ icao,type,value
 5AZ8,unicom,123.000
 5CL4,unicom,123.075
 5CO2,unicom,123.050
+5CO7,ctaf,122.900
 5DC3,ctaf,122.900
 5FA6,ctaf,122.900
 5FD3,ctaf,122.900
@@ -959,6 +975,7 @@ icao,type,value
 66TS,ctaf,122.900
 67AK,ctaf,122.800
 67AR,ctaf,122.900
+67IL,ctaf,122.900
 67MD,ctaf,122.900
 67OH,ctaf,122.900
 68AK,ctaf,122.800
@@ -976,6 +993,7 @@ icao,type,value
 69MI,ctaf,122.900
 69OH,ctaf,122.900
 69OI,ctaf,122.900
+69OK,ctaf,122.900
 69WT,ctaf,122.900
 6AK2,ctaf,122.900
 6AK3,ctaf,122.700
@@ -1203,6 +1221,8 @@ icao,type,value
 82NJ,ctaf,122.900
 82OH,ctaf,122.900
 82TE,unicom,122.725
+82WY,ctaf,122.900
+82XA,ctaf,122.900
 83GA,unicom,122.800
 83KS,ctaf,122.900
 83MI,ctaf,122.900
@@ -1313,6 +1333,7 @@ icao,type,value
 8VA9,ctaf,122.900
 8WA0,ctaf,122.900
 8WA1,unicom,123.050
+8WA2,ctaf,122.900
 8WI9,ctaf,122.900
 8WV3,ctaf,122.900
 8WV8,ctaf,122.900
@@ -1359,6 +1380,7 @@ icao,type,value
 95MN,ctaf,122.900
 95MS,ctaf,122.900
 95SC,ctaf,122.900
+95WY,ctaf,122.900
 96AK,ctaf,122.500
 96AL,ctaf,122.900
 96AR,ctaf,122.900
@@ -1402,6 +1424,7 @@ icao,type,value
 9AL6,ctaf,122.900
 9AL9,ctaf,122.900
 9DC9,ctaf,122.900
+9FA0,ctaf,122.900
 9FD4,ctaf,122.900
 9FL0,ctaf,122.900
 9KY3,unicom,122.800
@@ -1581,6 +1604,7 @@ CO16,unicom,123.050
 CO20,unicom,122.800
 CO30,ctaf,122.900
 CO37,unicom,123.050
+CO40,ctaf,122.900
 CO49,ctaf,122.900
 CO50,unicom,123.050
 CO55,ctaf,123.050
@@ -1677,9 +1701,9 @@ IL48,ctaf,122.800
 IL48,unicom,122.800
 IL54,ctaf,122.900
 IL62,ctaf,122.900
+IL68,ctaf,122.900
 IL72,ctaf,122.900
 IL73,ctaf,122.900
-IL84,unicom,122.800
 IL90,ctaf,122.900
 IL91,ctaf,122.900
 IL96,ctaf,122.900
@@ -1970,6 +1994,7 @@ K0Y6,ctaf,122.900
 K10C,ctaf,122.800
 K10C,unicom,122.800
 K10D,ctaf,122.900
+K10F,awos_phone,941-725-0701
 K10G,awos_phone,330-674-6279
 K10G,ctaf,123.000
 K10G,unicom,123.000
@@ -1981,7 +2006,7 @@ K11C,ctaf,118.300
 K11J,ctaf,122.900
 K11K,ctaf,122.900
 K11N,ctaf,122.900
-K11R,awos_phone,979-836-2303
+K11R,awos_phone,979-337-7231
 K11R,ctaf,123.075
 K11R,unicom,123.075
 K11S,ctaf,122.900
@@ -2457,7 +2482,6 @@ K2D5,ctaf,122.900
 K2D6,ctaf,122.900
 K2D7,ctaf,122.800
 K2D7,unicom,122.800
-K2E2,ctaf,122.900
 K2E5,ctaf,122.900
 K2E6,ctaf,122.900
 K2E7,ctaf,122.900
@@ -2773,7 +2797,7 @@ K3J6,ctaf,122.900
 K3JA,ctaf,122.900
 K3JC,ctaf,122.800
 K3JC,unicom,122.800
-K3K3,awos_phone,620-384-5869
+K3K3,awos_phone,620-315-5333
 K3K3,ctaf,122.800
 K3K3,unicom,122.800
 K3K7,awos_phone,620-214-5151
@@ -3283,6 +3307,7 @@ K5I2,ctaf,122.900
 K5I4,ctaf,123.075
 K5I4,unicom,123.075
 K5I6,ctaf,122.900
+K5J2,ctaf,122.900
 K5J5,ctaf,122.900
 K5J9,ctaf,122.900
 K5K0,ctaf,122.900
@@ -3666,8 +3691,8 @@ K7B9,unicom,123.000
 K7BM,awos_phone,303-512-4419
 K7D3,ctaf,122.900
 K7D8,ctaf,122.900
-K7F3,ctaf,122.800
-K7F3,unicom,122.800
+K7F3,ctaf,122.725
+K7F3,unicom,122.725
 K7F7,ctaf,122.700
 K7F7,unicom,122.700
 K7G0,ctaf,122.700
@@ -3979,7 +4004,6 @@ K9A5,unicom,122.800
 K9A8,ctaf,122.900
 K9A9,ctaf,122.900
 K9AK,ctaf,122.900
-K9B7,ctaf,122.900
 K9B8,ctaf,122.900
 K9C0,ctaf,123.600
 K9C8,ctaf,122.900
@@ -5241,7 +5265,7 @@ KCGE,awos_phone,410-228-7559
 KCGE,ctaf,122.700
 KCGE,unicom,122.700
 KCGF,awos_phone,216-998-7640
-KCGF,ctaf,118.500
+KCGF,ctaf,127.950
 KCGI,asos_phone,573-335-3811
 KCGI,ctaf,125.525
 KCGI,unicom,122.950
@@ -5678,7 +5702,6 @@ KD56,unicom,122.800
 KD57,awos_phone,701-348-9581
 KD57,ctaf,122.900
 KD58,ctaf,122.900
-KD59,ctaf,122.900
 KD60,awos_phone,701-664-4490
 KD60,ctaf,122.900
 KD61,ctaf,122.800
@@ -5962,7 +5985,7 @@ KDWX,awos_phone,307-383-2504
 KDWX,ctaf,122.900
 KDXE,ctaf,122.700
 KDXE,unicom,122.700
-KDXR,asos_phone,203-791-8227
+KDXR,asos_phone,475-454-9096
 KDXR,ctaf,119.400
 KDXR,unicom,122.950
 KDXX,awos_phone,320-598-3863
@@ -6332,7 +6355,7 @@ KEVV,unicom,122.950
 KEVW,asos_phone,307-789-0585
 KEVW,ctaf,123.000
 KEVW,unicom,123.000
-KEVY,awos_phone,302-378-2063
+KEVY,awos_phone,302-449-1194
 KEVY,ctaf,122.725
 KEVY,unicom,122.725
 KEWB,asos_phone,508-992-0195
@@ -6526,7 +6549,6 @@ KFFZ,asos_phone,480-641-4111
 KFFZ,ctaf,124.600
 KFFZ,unicom,122.950
 KFGN,awos_phone,218-395-0062
-KFGU,awos_phone,423-236-4028
 KFGU,ctaf,122.700
 KFGU,unicom,122.700
 KFGX,awos_phone,606-742-2008
@@ -7700,7 +7722,7 @@ KINW,ctaf,122.800
 KINW,unicom,122.800
 KIOB,awos_phone,859-498-7001
 KIOB,ctaf,122.800
-KIOW,asos_phone,319-339-9491
+KIOW,asos_phone,319-519-8960
 KIOW,ctaf,122.800
 KIOW,unicom,122.800
 KIPJ,awos_phone,704-735-6954
@@ -8180,7 +8202,7 @@ KLAR,unicom,123.050
 KLAS,asos_phone,702-582-5334
 KLAS,unicom,122.950
 KLAW,asos_phone,580-581-1351
-KLAW,ctaf,119.900
+KLAW,ctaf,127.050
 KLAW,unicom,122.950
 KLAX,asos_phone,310-602-6051
 KLAX,unicom,122.950
@@ -8284,6 +8306,7 @@ KLIH,asos_phone,808-855-3098
 KLIH,ctaf,118.900
 KLIT,asos_phone,501-376-0247
 KLIT,unicom,122.950
+KLIU,awos_phone,806-385-3993
 KLIU,ctaf,122.800
 KLIU,unicom,122.800
 KLJF,awos_phone,320-693-6456
@@ -8749,7 +8772,7 @@ KME3,ctaf,122.900
 KME5,ctaf,122.900
 KME6,ctaf,122.900
 KMEB,asos_phone,910-844-5338
-KMEB,ctaf,122.800
+KMEB,ctaf,122.700
 KMEB,unicom,122.700
 KMEI,asos_phone,601-207-0082
 KMEI,ctaf,133.975
@@ -9202,7 +9225,6 @@ KN07,ctaf,122.800
 KN07,unicom,122.800
 KN08,ctaf,122.900
 KN09,ctaf,122.900
-KN12,awos_phone,732-363-6471
 KN12,ctaf,122.800
 KN12,unicom,122.800
 KN13,ctaf,122.800
@@ -10969,7 +10991,7 @@ KSRC,unicom,122.700
 KSRE,awos_phone,405-382-0111
 KSRE,ctaf,122.800
 KSRE,unicom,122.800
-KSRQ,asos_phone,941-355-8482
+KSRQ,asos_phone,941-667-5704
 KSRQ,ctaf,120.100
 KSRQ,unicom,122.950
 KSRR,awos_phone,575-336-8455
@@ -11612,7 +11634,7 @@ KUNO,unicom,122.800
 KUNU,awos_phone,920-386-5682
 KUNU,ctaf,122.700
 KUNU,unicom,122.700
-KUNV,asos_phone,814-865-8799
+KUNV,awos_phone,814-865-8799
 KUNV,ctaf,128.475
 KUNV,unicom,122.950
 KUOS,ctaf,122.800
@@ -11844,7 +11866,6 @@ KW50,ctaf,122.800
 KW50,unicom,122.800
 KW52,ctaf,122.900
 KW55,ctaf,122.900
-KW56,ctaf,122.900
 KW57,ctaf,122.800
 KW57,unicom,122.800
 KW58,ctaf,122.900
@@ -12145,6 +12166,7 @@ LA77,ctaf,122.900
 LA87,unicom,122.800
 LA88,ctaf,122.900
 LL37,unicom,123.075
+LL39,ctaf,122.900
 LL84,unicom,123.075
 LS07,unicom,123.050
 LS15,unicom,123.000
@@ -12167,6 +12189,7 @@ MBNC,ctaf,118.850
 MBSC,ctaf,118.900
 MD27,ctaf,122.900
 MD31,unicom,122.700
+MD44,ctaf,122.900
 MD50,unicom,122.700
 MD57,unicom,122.800
 MD84,ctaf,122.900
@@ -12187,6 +12210,7 @@ ME35,ctaf,122.900
 ME41,ctaf,122.900
 ME47,ctaf,122.900
 ME50,ctaf,122.900
+ME56,ctaf,122.900
 ME62,unicom,122.800
 ME68,unicom,122.800
 ME74,ctaf,122.900
@@ -12281,6 +12305,7 @@ MN37,ctaf,122.900
 MN40,ctaf,122.900
 MN45,ctaf,122.900
 MN49,ctaf,122.900
+MN51,ctaf,122.900
 MN54,ctaf,122.900
 MN56,ctaf,122.900
 MN58,ctaf,122.900
@@ -12386,6 +12411,7 @@ NC62,unicom,123.050
 NC74,ctaf,122.800
 NC74,unicom,122.800
 NC91,unicom,123.050
+NC93,ctaf,122.900
 NC95,ctaf,122.900
 ND08,ctaf,122.900
 ND15,ctaf,122.900
@@ -12456,6 +12482,8 @@ NR33,ctaf,122.900
 NR44,ctaf,122.900
 NR49,ctaf,122.900
 NR57,ctaf,122.900
+NR61,ctaf,122.900
+NR70,ctaf,122.900
 NR76,ctaf,122.900
 NR85,ctaf,122.900
 NV01,ctaf,122.900
@@ -12595,6 +12623,7 @@ OL51,ctaf,122.900
 OL60,ctaf,122.900
 OL68,ctaf,122.900
 OL70,ctaf,122.900
+OL73,ctaf,122.900
 OR08,unicom,122.800
 OR40,unicom,122.700
 OR61,ctaf,122.900
@@ -12691,6 +12720,7 @@ TA79,ctaf,131.500
 TA81,unicom,122.700
 TE10,unicom,123.075
 TE18,unicom,123.050
+TE23,ctaf,122.900
 TE49,unicom,122.950
 TE73,ctaf,122.900
 TE90,unicom,123.050
@@ -12700,6 +12730,7 @@ TN02,unicom,122.950
 TN35,ctaf,122.825
 TN43,unicom,122.800
 TN57,unicom,123.075
+TN75,ctaf,123.800
 TN77,unicom,123.075
 TN80,unicom,122.725
 TN85,unicom,122.725
@@ -12709,6 +12740,7 @@ TS07,ctaf,122.900
 TS15,ctaf,122.900
 TS18,unicom,122.700
 TS19,ctaf,122.900
+TS33,ctaf,122.900
 TS36,ctaf,122.750
 TS42,unicom,123.050
 TS45,unicom,123.075
@@ -12852,7 +12884,7 @@ TWR3CCR,ground,118.025
 TWR3CDW,ground,119.800
 TWR3CEF,ground,118.350
 TWR3CFO,ground,119.025
-TWR3CGF,ground,118.500
+TWR3CGF,ground,119.950
 TWR3CGI,ground,124.700
 TWR3CHA,ground,118.300
 TWR3CHD,ground,124.400
@@ -12866,11 +12898,11 @@ TWR3CLE,departure,128.250
 TWR3CLE,ground,121.500
 TWR3CLL,ground,118.500
 TWR3CLT,departure,118.100
+TWR3CLT,departure,124.000
 TWR3CLT,departure,126.150
 TWR3CLT,departure,134.750
 TWR3CLT,ground,120.500
-TWR3CLT,ground,121.900
-TWR3CLT,tower,124.000
+TWR3CLT,tower,125.350
 TWR3CMA,ground,120.750
 TWR3CMH,departure,132.700
 TWR3CMH,ground,121.500
@@ -13288,6 +13320,7 @@ TWR3MYF,ground,118.225
 TWR3MYGF118.5,ground,121.700
 TWR3MYNN118.3,ground,118.700
 TWR3MYR,ground,119.200
+TWR3MYR,ground,127.400
 TWR3N90,departure,119.200
 TWR3N90,departure,127.600
 TWR3N90,departure,132.800
@@ -13319,7 +13352,7 @@ TWR3NLC,ground,134.225
 TWR3NMM,departure,120.500
 TWR3NOG,ground,128.400
 TWR3NPA,ground,120.650
-TWR3NQA,ground,120.250
+TWR3NQA,ground,118.925
 TWR3NQI,ground,119.900
 TWR3NQX,ground,118.575
 TWR3NRB,ground,118.750
@@ -14245,6 +14278,7 @@ TWR7CLT,departure,120.050
 TWR7CLT,departure,128.325
 TWR7CLT,departure,134.750
 TWR7CLT,tower,120.050
+TWR7CLT,tower,125.350
 TWR7CLT,tower,126.150
 TWR7CLT,tower,127.200
 TWR7CLT,tower,127.250
@@ -14797,6 +14831,8 @@ TWR7MUO,departure,124.800
 TWR7MWH,departure,126.400
 TWR7MYR,departure,119.200
 TWR7MYR,departure,127.400
+TWR7MYR,tower,119.200
+TWR7MYR,tower,127.400
 TWR7N90,approach,127.300
 TWR7N90,departure,120.050
 TWR7N90,departure,120.400
@@ -15335,7 +15371,7 @@ TWR7TPA,clearance,119.650
 TWR7TPA,clearance,125.300
 TWR7TPA,clearance,135.500
 TWR7TPA,departure,119.650
-TWR7TPA,departure,119.900
+TWR7TPA,departure,120.475
 TWR7TPA,departure,120.650
 TWR7TPA,departure,124.950
 TWR7TPA,departure,125.300
@@ -15407,6 +15443,7 @@ TWR9ALB,tower,124.000
 TWR9ANC,tower,124.000
 TWR9APA,tower,124.000
 TWR9APF,tower,124.000
+TWR9ASE,tower,124.000
 TWR9ATL,tower,124.000
 TWR9AUS,tower,124.000
 TWR9BAF,tower,124.000
@@ -15655,6 +15692,7 @@ WI72,ctaf,122.800
 WI72,unicom,122.800
 WI75,ctaf,122.900
 WI80,ctaf,122.900
+WI83,ctaf,122.900
 WI89,ctaf,122.700
 WI89,unicom,122.700
 WI98,ctaf,122.900
@@ -15701,6 +15739,7 @@ WY53,ctaf,122.900
 WY54,ctaf,122.900
 WY56,ctaf,122.900
 WY58,ctaf,122.900
+WY70,ctaf,122.900
 XA07,unicom,123.000
 XA86,ctaf,122.900
 XS09,ctaf,122.900
